@@ -1,0 +1,133 @@
+/* ===== Global Styles ===== */
+:root{
+  --bg-dark:#192A51;
+  --accent:#8B9EB7;
+  --text-light:#ffffff;
+  --card-bg:#1e3364;
+  --radius:0.8rem;
+}
+
+*{box-sizing:border-box;margin:0;padding:0;}
+body{
+  font-family:'Roboto',sans-serif;
+  background:var(--bg-dark);
+  color:var(--text-light);
+  line-height:1.6;
+  scroll-behavior:smooth;
+}
+
+/* ===== Hero Section ===== */
+.hero{
+  text-align:center;
+  padding:4rem 1rem 3rem;
+  background:linear-gradient(180deg,var(--bg-dark),#22386d);
+}
+.profile-pic{
+  width:130px;
+  height:130px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid var(--accent);
+  margin-bottom:1rem;
+}
+.hero h1{
+  font-family:'Raleway',sans-serif;
+  font-size:2rem;
+  margin-bottom:0.5rem;
+}
+.tagline{
+  color:var(--accent);
+  font-size:1rem;
+}
+
+/* ===== Sections ===== */
+.section{
+  padding:3rem 1rem;
+  max-width:900px;
+  margin:auto;
+}
+.section h2{
+  font-family:'Raleway',sans-serif;
+  color:var(--accent);
+  margin-bottom:1rem;
+  font-size:1.4rem;
+  text-align:center;
+}
+
+/* ===== About ===== */
+.about p{
+  text-align:center;
+  max-width:650px;
+  margin:auto;
+}
+
+/* ===== Projects ===== */
+.project-grid{
+  display:flex;
+  flex-wrap:wrap;
+  gap:1rem;
+  justify-content:center;
+}
+.project-card{
+  background:var(--card-bg);
+  padding:1rem;
+  border-radius:var(--radius);
+  flex:1 1 260px;
+  max-width:280px;
+  transition:transform .2s, box-shadow .2s;
+}
+.project-card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 6px 12px rgba(0,0,0,0.3);
+}
+.project-card h3{
+  color:var(--accent);
+  margin-bottom:0.5rem;
+  font-size:1.05rem;
+}
+
+/* ===== Skills ===== */
+.skills-list{
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:0.8rem;
+  list-style:none;
+  margin-top:1rem;
+}
+.skills-list li{
+  background:var(--accent);
+  color:var(--bg-dark);
+  padding:0.5rem 0.9rem;
+  border-radius:var(--radius);
+  font-weight:600;
+  font-family:'Raleway',sans-serif;
+}
+
+/* ===== Contact ===== */
+.contact{
+  text-align:center;
+}
+.email-link{
+  color:var(--accent);
+  font-weight:600;
+  text-decoration:none;
+}
+.email-link:hover{
+  text-decoration:underline;
+}
+
+/* ===== Footer ===== */
+.footer{
+  text-align:center;
+  padding:1.5rem 1rem;
+  border-top:1px solid rgba(255,255,255,0.1);
+  color:var(--accent);
+  font-size:0.9rem;
+}
+
+/* ===== Responsive ===== */
+@media(max-width:700px){
+  .project-grid{flex-direction:column;align-items:center;}
+  .project-card{max-width:100%;}
+}
